@@ -1,0 +1,1585 @@
+{
+  "schemaVersion": 1,
+  "records": [
+    {
+      "id": "demo-workflow-v2-edu-01",
+      "demo": true,
+      "version": 1,
+      "year": 2027,
+      "ministry": "교육부",
+      "title": "학교 학습자료 접근성 점검 인력 보강",
+      "office": "학습자료지원센터",
+      "unit": "소속",
+      "type": "인력 보강",
+      "theme": "학습 접근성",
+      "note": "가상 시연 자료. 시범학교에서 제출하는 전자 교재의 자막과 대체 텍스트를 점검할 인력을 요청합니다.",
+      "requestedStaff": 10,
+      "requestedOrg": 0,
+      "breakdown": {
+        "orgName": "",
+        "staff": {
+          "일반직": 10
+        },
+        "grades": {
+          "일반직 · 7급": 3,
+          "일반직 · 8급": 3,
+          "일반직 · 9급": 4
+        },
+        "org": {},
+        "changes": {}
+      },
+      "reviews": [],
+      "workflow": {
+        "stage": "draft",
+        "history": []
+      },
+      "createdAt": "2026-11-02T00:00:00.000Z",
+      "updatedAt": "2026-11-02T00:00:00.000Z",
+      "sourceName": "2027년도 가상 시연 자료",
+      "sourceRow": 2
+    },
+    {
+      "id": "demo-workflow-v2-edu-02",
+      "demo": true,
+      "version": 1,
+      "year": 2027,
+      "ministry": "교육부",
+      "title": "교원 연수 신청 상담 인력 보강",
+      "office": "교원연수지원과",
+      "unit": "본부",
+      "type": "인력 보강",
+      "theme": "교원 연수",
+      "note": "가상 시연 자료. 연수 접수가 겹치는 기간에 문의 접수와 수강 일정 조정을 분담하려는 요구입니다.",
+      "requestedStaff": 4,
+      "requestedOrg": 0,
+      "breakdown": {
+        "orgName": "",
+        "staff": {
+          "일반직": 4
+        },
+        "grades": {
+          "일반직 · 6급": 1,
+          "일반직 · 7급": 2,
+          "일반직 · 8급": 1
+        },
+        "org": {},
+        "changes": {}
+      },
+      "reviews": [],
+      "workflow": {
+        "stage": "review",
+        "history": [
+          {
+            "from": "draft",
+            "to": "review",
+            "at": "2026-11-04T00:00:00.000Z",
+            "role": "ministry",
+            "actor": "김서윤",
+            "note": "소관 검토를 위해 요구를 제출합니다."
+          }
+        ]
+      },
+      "createdAt": "2026-11-03T00:00:00.000Z",
+      "updatedAt": "2026-11-04T00:00:00.000Z",
+      "sourceName": "2027년도 가상 시연 자료",
+      "sourceRow": 3
+    },
+    {
+      "id": "demo-workflow-v2-edu-03",
+      "demo": true,
+      "version": 1,
+      "year": 2027,
+      "ministry": "교육부",
+      "title": "학교시설 점검자료 표준화팀 신설",
+      "office": "학교환경기획과",
+      "unit": "본부",
+      "type": "기구 신설 및 인력 보강",
+      "theme": "학교 시설",
+      "note": "가상 시연 자료. 학교별로 다른 시설 점검표를 공통 양식으로 바꾸고 누락 항목을 확인할 팀을 요청합니다.",
+      "requestedStaff": 5,
+      "requestedOrg": 1,
+      "breakdown": {
+        "orgName": "시설자료표준화팀",
+        "staff": {
+          "일반직": 5
+        },
+        "grades": {
+          "일반직 · 5급": 1,
+          "일반직 · 6급": 1,
+          "일반직 · 7급": 2,
+          "일반직 · 8급": 1
+        },
+        "org": {
+          "5급": 1
+        },
+        "changes": {}
+      },
+      "reviews": [
+        {
+          "round": 1,
+          "label": "1차 검토",
+          "decision": "조정수용",
+          "note": "표준화팀 신설을 반영합니다. 자료 접수는 기존 창구와 통합하여 8급 1명을 제외합니다.",
+          "unit": "본부",
+          "createdAt": "2026-11-06T00:00:00.000Z",
+          "staff": 4,
+          "org": 1,
+          "breakdown": {
+            "orgName": "시설자료표준화팀",
+            "staff": {
+              "일반직": 4
+            },
+            "grades": {
+              "일반직 · 5급": 1,
+              "일반직 · 6급": 1,
+              "일반직 · 7급": 2
+            },
+            "org": {
+              "5급": 1
+            },
+            "changes": {}
+          }
+        }
+      ],
+      "workflow": {
+        "stage": "collect",
+        "history": [
+          {
+            "from": "draft",
+            "to": "review",
+            "at": "2026-11-05T00:00:00.000Z",
+            "role": "ministry",
+            "actor": "김서윤",
+            "note": "소관 검토를 위해 요구를 제출합니다."
+          },
+          {
+            "from": "review",
+            "to": "collect",
+            "at": "2026-11-08T00:00:00.000Z",
+            "role": "reviewer",
+            "actor": "박도현",
+            "note": "검토 결과를 부서 취합으로 보냅니다."
+          }
+        ]
+      },
+      "createdAt": "2026-11-04T00:00:00.000Z",
+      "updatedAt": "2026-11-08T00:00:00.000Z",
+      "sourceName": "2027년도 가상 시연 자료",
+      "sourceRow": 4
+    },
+    {
+      "id": "demo-workflow-v2-edu-04",
+      "demo": true,
+      "version": 1,
+      "year": 2027,
+      "ministry": "교육부",
+      "title": "권역 학습교구 공동 대여 인력 보강",
+      "office": "교구공유지원센터",
+      "unit": "소속",
+      "type": "인력 보강",
+      "theme": "교육 자원 공유",
+      "note": "가상 시연 자료. 교구 발송·회수 일정과 수리 요청을 함께 관리할 인력을 요청합니다.",
+      "requestedStaff": 6,
+      "requestedOrg": 0,
+      "breakdown": {
+        "orgName": "",
+        "staff": {
+          "일반직": 6
+        },
+        "grades": {
+          "일반직 · 6급": 1,
+          "일반직 · 7급": 2,
+          "일반직 · 8급": 3
+        },
+        "org": {},
+        "changes": {}
+      },
+      "reviews": [
+        {
+          "round": 1,
+          "label": "1차 검토",
+          "decision": "조정수용",
+          "note": "발송과 회수 업무를 기준으로 운영 인력 3명을 반영합니다.",
+          "unit": "소속",
+          "createdAt": "2026-11-07T00:00:00.000Z",
+          "staff": 3,
+          "org": 0,
+          "breakdown": {
+            "orgName": "",
+            "staff": {
+              "일반직": 3
+            },
+            "grades": {
+              "일반직 · 7급": 2,
+              "일반직 · 8급": 1
+            },
+            "org": {},
+            "changes": {}
+          }
+        },
+        {
+          "round": 2,
+          "label": "재검토(2차)",
+          "decision": "조정수용",
+          "note": "권역 간 배차 조정 업무를 추가로 확인하여 6급 1명을 더 반영합니다.",
+          "unit": "소속",
+          "createdAt": "2026-11-08T00:00:00.000Z",
+          "staff": 4,
+          "org": 0,
+          "breakdown": {
+            "orgName": "",
+            "staff": {
+              "일반직": 4
+            },
+            "grades": {
+              "일반직 · 6급": 1,
+              "일반직 · 7급": 2,
+              "일반직 · 8급": 1
+            },
+            "org": {},
+            "changes": {}
+          }
+        }
+      ],
+      "workflow": {
+        "stage": "final",
+        "history": [
+          {
+            "from": "draft",
+            "to": "review",
+            "at": "2026-11-06T00:00:00.000Z",
+            "role": "ministry",
+            "actor": "김서윤",
+            "note": "소관 검토를 위해 요구를 제출합니다."
+          },
+          {
+            "from": "review",
+            "to": "collect",
+            "at": "2026-11-09T00:00:00.000Z",
+            "role": "reviewer",
+            "actor": "박도현",
+            "note": "검토 결과를 부서 취합으로 보냅니다."
+          },
+          {
+            "from": "collect",
+            "to": "final",
+            "at": "2026-11-10T00:00:00.000Z",
+            "role": "collector",
+            "actor": "이수민",
+            "note": "소관 부서의 검토 결과를 확인하고 총괄 취합으로 보냅니다."
+          }
+        ]
+      },
+      "createdAt": "2026-11-05T00:00:00.000Z",
+      "updatedAt": "2026-11-10T00:00:00.000Z",
+      "sourceName": "2027년도 가상 시연 자료",
+      "sourceRow": 5
+    },
+    {
+      "id": "demo-workflow-v2-edu-05",
+      "demo": true,
+      "version": 1,
+      "year": 2027,
+      "ministry": "교육부",
+      "title": "교육통계 오류 정정 접수팀 신설",
+      "office": "교육통계운영과",
+      "unit": "본부",
+      "type": "기구 신설 및 인력 보강",
+      "theme": "통계 품질",
+      "note": "가상 시연 자료. 학교의 통계 정정 요청을 접수하고 처리 결과를 안내할 별도 팀을 요청합니다.",
+      "requestedStaff": 5,
+      "requestedOrg": 1,
+      "breakdown": {
+        "orgName": "통계정정지원팀",
+        "staff": {
+          "일반직": 5
+        },
+        "grades": {
+          "일반직 · 5급": 1,
+          "일반직 · 7급": 2,
+          "일반직 · 8급": 2
+        },
+        "org": {
+          "5급": 1
+        },
+        "changes": {}
+      },
+      "reviews": [
+        {
+          "round": 1,
+          "label": "1차 검토",
+          "decision": "불수용",
+          "note": "기존 통계 상담창구에서 정정 접수까지 맡을 수 있어 별도 기구와 증원을 반영하지 않습니다.",
+          "unit": "본부",
+          "createdAt": "2026-11-08T00:00:00.000Z",
+          "staff": 0,
+          "org": 0,
+          "breakdown": {
+            "orgName": "",
+            "staff": {
+              "일반직": 0
+            },
+            "grades": {},
+            "org": {},
+            "changes": {}
+          }
+        }
+      ],
+      "workflow": {
+        "stage": "done",
+        "history": [
+          {
+            "from": "draft",
+            "to": "review",
+            "at": "2026-11-07T00:00:00.000Z",
+            "role": "ministry",
+            "actor": "김서윤",
+            "note": "소관 검토를 위해 요구를 제출합니다."
+          },
+          {
+            "from": "review",
+            "to": "collect",
+            "at": "2026-11-10T00:00:00.000Z",
+            "role": "reviewer",
+            "actor": "박도현",
+            "note": "검토 결과를 부서 취합으로 보냅니다."
+          },
+          {
+            "from": "collect",
+            "to": "final",
+            "at": "2026-11-11T00:00:00.000Z",
+            "role": "collector",
+            "actor": "이수민",
+            "note": "소관 부서의 검토 결과를 확인하고 총괄 취합으로 보냅니다."
+          },
+          {
+            "from": "final",
+            "to": "done",
+            "at": "2026-11-12T00:00:00.000Z",
+            "role": "lead",
+            "actor": "신지현",
+            "note": "이번 요구 건의 총괄 취합을 확정합니다."
+          }
+        ]
+      },
+      "createdAt": "2026-11-06T00:00:00.000Z",
+      "updatedAt": "2026-11-12T00:00:00.000Z",
+      "sourceName": "2027년도 가상 시연 자료",
+      "sourceRow": 6
+    },
+    {
+      "id": "demo-workflow-v2-mfa-01",
+      "demo": true,
+      "version": 1,
+      "year": 2027,
+      "ministry": "외교부",
+      "title": "공관 공동구매 정산 인력 보강",
+      "office": "공관조달지원과",
+      "unit": "본부",
+      "type": "인력 보강",
+      "theme": "공관 운영",
+      "note": "가상 시연 자료. 여러 공관이 함께 구매한 물품의 비용 배분과 증빙 대조를 맡을 인력을 요청합니다.",
+      "requestedStaff": 3,
+      "requestedOrg": 0,
+      "breakdown": {
+        "orgName": "",
+        "staff": {
+          "일반직": 3
+        },
+        "grades": {
+          "일반직 · 6급": 1,
+          "일반직 · 7급": 2
+        },
+        "org": {},
+        "changes": {}
+      },
+      "reviews": [],
+      "workflow": {
+        "stage": "draft",
+        "history": []
+      },
+      "createdAt": "2026-11-07T00:00:00.000Z",
+      "updatedAt": "2026-11-07T00:00:00.000Z",
+      "sourceName": "2027년도 가상 시연 자료",
+      "sourceRow": 7
+    },
+    {
+      "id": "demo-workflow-v2-mfa-02",
+      "demo": true,
+      "version": 1,
+      "year": 2027,
+      "ministry": "외교부",
+      "title": "공관 통번역 용어 관리팀 신설",
+      "office": "언어서비스기획과",
+      "unit": "본부",
+      "type": "기구 신설 및 인력 보강",
+      "theme": "언어 서비스",
+      "note": "가상 시연 자료. 공관에서 쓰는 안내문의 용어를 정리하고 언어별 번역본을 관리할 팀을 요청합니다.",
+      "requestedStaff": 4,
+      "requestedOrg": 1,
+      "breakdown": {
+        "orgName": "공관용어지원팀",
+        "staff": {
+          "일반직": 4
+        },
+        "grades": {
+          "일반직 · 5급": 1,
+          "일반직 · 7급": 2,
+          "일반직 · 8급": 1
+        },
+        "org": {
+          "5급": 1
+        },
+        "changes": {}
+      },
+      "reviews": [
+        {
+          "round": 1,
+          "label": "1차 검토",
+          "decision": "보류",
+          "note": "공관별 번역 요청 건수와 기존 검수 인력의 업무량을 보완한 뒤 재검토합니다.",
+          "unit": "본부",
+          "createdAt": "2026-11-10T00:00:00.000Z",
+          "staff": 0,
+          "org": 0,
+          "breakdown": {
+            "orgName": "",
+            "staff": {
+              "일반직": 0
+            },
+            "grades": {},
+            "org": {},
+            "changes": {}
+          }
+        }
+      ],
+      "workflow": {
+        "stage": "review",
+        "history": [
+          {
+            "from": "draft",
+            "to": "review",
+            "at": "2026-11-09T00:00:00.000Z",
+            "role": "ministry",
+            "actor": "한지우",
+            "note": "소관 검토를 위해 요구를 제출합니다."
+          }
+        ]
+      },
+      "createdAt": "2026-11-08T00:00:00.000Z",
+      "updatedAt": "2026-11-10T00:00:00.000Z",
+      "sourceName": "2027년도 가상 시연 자료",
+      "sourceRow": 8
+    },
+    {
+      "id": "demo-workflow-v2-mfa-03",
+      "demo": true,
+      "version": 1,
+      "year": 2027,
+      "ministry": "외교부",
+      "title": "순회 영사민원 예약 안내 인력 보강",
+      "office": "순회민원지원실",
+      "unit": "소속",
+      "type": "인력 보강",
+      "theme": "영사 민원",
+      "note": "가상 시연 자료. 이동 민원창구의 방문 일정을 조정하고 예약 변경을 안내할 인력을 요청합니다.",
+      "requestedStaff": 4,
+      "requestedOrg": 0,
+      "breakdown": {
+        "orgName": "",
+        "staff": {
+          "일반직": 4
+        },
+        "grades": {
+          "일반직 · 7급": 1,
+          "일반직 · 8급": 2,
+          "일반직 · 9급": 1
+        },
+        "org": {},
+        "changes": {}
+      },
+      "reviews": [
+        {
+          "round": 1,
+          "label": "1차 검토",
+          "decision": "수용",
+          "note": "접수·예약 변경·현장 안내의 교대 운영을 위해 요구한 4명을 모두 반영합니다.",
+          "unit": "소속",
+          "createdAt": "2026-11-11T00:00:00.000Z",
+          "staff": 4,
+          "org": 0,
+          "breakdown": {
+            "orgName": "",
+            "staff": {
+              "일반직": 4
+            },
+            "grades": {
+              "일반직 · 7급": 1,
+              "일반직 · 8급": 2,
+              "일반직 · 9급": 1
+            },
+            "org": {},
+            "changes": {}
+          }
+        }
+      ],
+      "workflow": {
+        "stage": "collect",
+        "history": [
+          {
+            "from": "draft",
+            "to": "review",
+            "at": "2026-11-10T00:00:00.000Z",
+            "role": "ministry",
+            "actor": "한지우",
+            "note": "소관 검토를 위해 요구를 제출합니다."
+          },
+          {
+            "from": "review",
+            "to": "collect",
+            "at": "2026-11-13T00:00:00.000Z",
+            "role": "reviewer",
+            "actor": "최지안",
+            "note": "검토 결과를 부서 취합으로 보냅니다."
+          }
+        ]
+      },
+      "createdAt": "2026-11-09T00:00:00.000Z",
+      "updatedAt": "2026-11-13T00:00:00.000Z",
+      "sourceName": "2027년도 가상 시연 자료",
+      "sourceRow": 9
+    },
+    {
+      "id": "demo-workflow-v2-mfa-04",
+      "demo": true,
+      "version": 1,
+      "year": 2027,
+      "ministry": "외교부",
+      "title": "공관 기록물 이관 목록 정비 인력 보강",
+      "office": "공관기록지원실",
+      "unit": "소속",
+      "type": "인력 보강",
+      "theme": "기록 관리",
+      "note": "가상 시연 자료. 이관 대상 기록물의 목록을 대조하고 보존 상자별 식별 정보를 정비할 인력을 요청합니다.",
+      "requestedStaff": 4,
+      "requestedOrg": 0,
+      "breakdown": {
+        "orgName": "",
+        "staff": {
+          "일반직": 4
+        },
+        "grades": {
+          "일반직 · 6급": 1,
+          "일반직 · 7급": 2,
+          "일반직 · 8급": 1
+        },
+        "org": {},
+        "changes": {}
+      },
+      "reviews": [
+        {
+          "round": 1,
+          "label": "1차 검토",
+          "decision": "조정수용",
+          "note": "목록 대조와 상자 표기 담당 3명을 반영합니다. 일정 관리는 기존 책임자가 맡습니다.",
+          "unit": "소속",
+          "createdAt": "2026-11-12T00:00:00.000Z",
+          "staff": 3,
+          "org": 0,
+          "breakdown": {
+            "orgName": "",
+            "staff": {
+              "일반직": 3
+            },
+            "grades": {
+              "일반직 · 7급": 2,
+              "일반직 · 8급": 1
+            },
+            "org": {},
+            "changes": {}
+          }
+        }
+      ],
+      "workflow": {
+        "stage": "final",
+        "history": [
+          {
+            "from": "draft",
+            "to": "review",
+            "at": "2026-11-11T00:00:00.000Z",
+            "role": "ministry",
+            "actor": "한지우",
+            "note": "소관 검토를 위해 요구를 제출합니다."
+          },
+          {
+            "from": "review",
+            "to": "collect",
+            "at": "2026-11-14T00:00:00.000Z",
+            "role": "reviewer",
+            "actor": "최지안",
+            "note": "검토 결과를 부서 취합으로 보냅니다."
+          },
+          {
+            "from": "collect",
+            "to": "final",
+            "at": "2026-11-15T00:00:00.000Z",
+            "role": "collector",
+            "actor": "정유진",
+            "note": "소관 부서의 검토 결과를 확인하고 총괄 취합으로 보냅니다."
+          }
+        ]
+      },
+      "createdAt": "2026-11-10T00:00:00.000Z",
+      "updatedAt": "2026-11-15T00:00:00.000Z",
+      "sourceName": "2027년도 가상 시연 자료",
+      "sourceRow": 10
+    },
+    {
+      "id": "demo-workflow-v2-mfa-05",
+      "demo": true,
+      "version": 1,
+      "year": 2027,
+      "ministry": "외교부",
+      "title": "공관 야간 문의 연계팀 신설",
+      "office": "영사연락지원과",
+      "unit": "본부",
+      "type": "기구 신설 및 인력 보강",
+      "theme": "영사 민원",
+      "note": "가상 시연 자료. 시차로 생기는 야간 문의를 해당 공관의 주간 담당자에게 인계할 팀을 요청합니다.",
+      "requestedStaff": 4,
+      "requestedOrg": 1,
+      "breakdown": {
+        "orgName": "야간문의연계팀",
+        "staff": {
+          "일반직": 4
+        },
+        "grades": {
+          "일반직 · 5급": 1,
+          "일반직 · 6급": 1,
+          "일반직 · 7급": 2
+        },
+        "org": {
+          "5급": 1
+        },
+        "changes": {}
+      },
+      "reviews": [
+        {
+          "round": 1,
+          "label": "1차 검토",
+          "decision": "조정수용",
+          "note": "기존 연락반에서 인계를 맡는 조건으로 7급 2명을 우선 반영합니다.",
+          "unit": "본부",
+          "createdAt": "2026-11-13T00:00:00.000Z",
+          "staff": 2,
+          "org": 0,
+          "breakdown": {
+            "orgName": "",
+            "staff": {
+              "일반직": 2
+            },
+            "grades": {
+              "일반직 · 7급": 2
+            },
+            "org": {},
+            "changes": {}
+          }
+        },
+        {
+          "round": 2,
+          "label": "재검토(2차)",
+          "decision": "수용",
+          "note": "권역별 교대 시간표를 확인하여 전담팀 1개와 팀장을 포함한 4명을 반영합니다.",
+          "unit": "본부",
+          "createdAt": "2026-11-14T00:00:00.000Z",
+          "staff": 4,
+          "org": 1,
+          "breakdown": {
+            "orgName": "야간문의연계팀",
+            "staff": {
+              "일반직": 4
+            },
+            "grades": {
+              "일반직 · 5급": 1,
+              "일반직 · 6급": 1,
+              "일반직 · 7급": 2
+            },
+            "org": {
+              "5급": 1
+            },
+            "changes": {}
+          }
+        }
+      ],
+      "workflow": {
+        "stage": "done",
+        "history": [
+          {
+            "from": "draft",
+            "to": "review",
+            "at": "2026-11-12T00:00:00.000Z",
+            "role": "ministry",
+            "actor": "한지우",
+            "note": "소관 검토를 위해 요구를 제출합니다."
+          },
+          {
+            "from": "review",
+            "to": "collect",
+            "at": "2026-11-15T00:00:00.000Z",
+            "role": "reviewer",
+            "actor": "최지안",
+            "note": "검토 결과를 부서 취합으로 보냅니다."
+          },
+          {
+            "from": "collect",
+            "to": "final",
+            "at": "2026-11-16T00:00:00.000Z",
+            "role": "collector",
+            "actor": "정유진",
+            "note": "소관 부서의 검토 결과를 확인하고 총괄 취합으로 보냅니다."
+          },
+          {
+            "from": "final",
+            "to": "done",
+            "at": "2026-11-17T00:00:00.000Z",
+            "role": "lead",
+            "actor": "신지현",
+            "note": "이번 요구 건의 총괄 취합을 확정합니다."
+          }
+        ]
+      },
+      "createdAt": "2026-11-11T00:00:00.000Z",
+      "updatedAt": "2026-11-17T00:00:00.000Z",
+      "sourceName": "2027년도 가상 시연 자료",
+      "sourceRow": 11
+    },
+    {
+      "id": "demo-workflow-v2-fin-01",
+      "demo": true,
+      "version": 1,
+      "year": 2027,
+      "ministry": "재경부",
+      "title": "지역 재정 비교자료 검증 인력 보강",
+      "office": "지역재정자료과",
+      "unit": "본부",
+      "type": "인력 보강",
+      "theme": "재정 통계",
+      "note": "가상 시연 자료. 지역별 비교표에서 회계 기간과 지표 단위가 일치하는지 확인할 인력을 요청합니다.",
+      "requestedStaff": 5,
+      "requestedOrg": 0,
+      "breakdown": {
+        "orgName": "",
+        "staff": {
+          "일반직": 5
+        },
+        "grades": {
+          "일반직 · 6급": 1,
+          "일반직 · 7급": 3,
+          "일반직 · 8급": 1
+        },
+        "org": {},
+        "changes": {}
+      },
+      "reviews": [],
+      "workflow": {
+        "stage": "draft",
+        "history": []
+      },
+      "createdAt": "2026-11-12T00:00:00.000Z",
+      "updatedAt": "2026-11-12T00:00:00.000Z",
+      "sourceName": "2027년도 가상 시연 자료",
+      "sourceRow": 12
+    },
+    {
+      "id": "demo-workflow-v2-fin-02",
+      "demo": true,
+      "version": 1,
+      "year": 2027,
+      "ministry": "재경부",
+      "title": "회계 서식 질의 분류 인력 보강",
+      "office": "회계서식지원센터",
+      "unit": "소속",
+      "type": "인력 보강",
+      "theme": "회계 상담",
+      "note": "가상 시연 자료. 서식 작성 문의를 지출·정산·결산으로 분류하여 담당자에게 배정할 인력을 요청합니다.",
+      "requestedStaff": 4,
+      "requestedOrg": 0,
+      "breakdown": {
+        "orgName": "",
+        "staff": {
+          "일반직": 4
+        },
+        "grades": {
+          "일반직 · 6급": 1,
+          "일반직 · 7급": 2,
+          "일반직 · 8급": 1
+        },
+        "org": {},
+        "changes": {}
+      },
+      "reviews": [],
+      "workflow": {
+        "stage": "review",
+        "history": [
+          {
+            "from": "draft",
+            "to": "review",
+            "at": "2026-11-14T00:00:00.000Z",
+            "role": "ministry",
+            "actor": "윤하준",
+            "note": "소관 검토를 위해 요구를 제출합니다."
+          }
+        ]
+      },
+      "createdAt": "2026-11-13T00:00:00.000Z",
+      "updatedAt": "2026-11-14T00:00:00.000Z",
+      "sourceName": "2027년도 가상 시연 자료",
+      "sourceRow": 13
+    },
+    {
+      "id": "demo-workflow-v2-fin-03",
+      "demo": true,
+      "version": 1,
+      "year": 2027,
+      "ministry": "재경부",
+      "title": "재정통계 공표 일정 조정팀 신설",
+      "office": "재정통계기획과",
+      "unit": "본부",
+      "type": "기구 신설 및 인력 보강",
+      "theme": "재정 통계",
+      "note": "가상 시연 자료. 부서별 통계 공표 일정을 대조하고 겹치는 발표를 조정할 팀을 요청합니다.",
+      "requestedStaff": 3,
+      "requestedOrg": 1,
+      "breakdown": {
+        "orgName": "공표일정조정팀",
+        "staff": {
+          "일반직": 3
+        },
+        "grades": {
+          "일반직 · 5급": 1,
+          "일반직 · 6급": 1,
+          "일반직 · 7급": 1
+        },
+        "org": {
+          "5급": 1
+        },
+        "changes": {}
+      },
+      "reviews": [
+        {
+          "round": 1,
+          "label": "1차 검토",
+          "decision": "조정수용",
+          "note": "기존 통계기획 부서에서 일정을 조정하도록 하고 실무 인력 2명만 반영합니다.",
+          "unit": "본부",
+          "createdAt": "2026-11-16T00:00:00.000Z",
+          "staff": 2,
+          "org": 0,
+          "breakdown": {
+            "orgName": "",
+            "staff": {
+              "일반직": 2
+            },
+            "grades": {
+              "일반직 · 6급": 1,
+              "일반직 · 7급": 1
+            },
+            "org": {},
+            "changes": {}
+          }
+        }
+      ],
+      "workflow": {
+        "stage": "collect",
+        "history": [
+          {
+            "from": "draft",
+            "to": "review",
+            "at": "2026-11-15T00:00:00.000Z",
+            "role": "ministry",
+            "actor": "윤하준",
+            "note": "소관 검토를 위해 요구를 제출합니다."
+          },
+          {
+            "from": "review",
+            "to": "collect",
+            "at": "2026-11-18T00:00:00.000Z",
+            "role": "reviewer",
+            "actor": "김다은",
+            "note": "검토 결과를 부서 취합으로 보냅니다."
+          }
+        ]
+      },
+      "createdAt": "2026-11-14T00:00:00.000Z",
+      "updatedAt": "2026-11-18T00:00:00.000Z",
+      "sourceName": "2027년도 가상 시연 자료",
+      "sourceRow": 14
+    },
+    {
+      "id": "demo-workflow-v2-fin-04",
+      "demo": true,
+      "version": 1,
+      "year": 2027,
+      "ministry": "재경부",
+      "title": "예산 분류코드 정비 인력 보강",
+      "office": "예산분류지원과",
+      "unit": "본부",
+      "type": "인력 보강",
+      "theme": "예산 분류",
+      "note": "가상 시연 자료. 새 분류코드와 이전 코드의 대응표를 작성하고 중복 항목을 확인할 인력을 요청합니다.",
+      "requestedStaff": 5,
+      "requestedOrg": 0,
+      "breakdown": {
+        "orgName": "",
+        "staff": {
+          "일반직": 5
+        },
+        "grades": {
+          "일반직 · 6급": 1,
+          "일반직 · 7급": 2,
+          "일반직 · 8급": 2
+        },
+        "org": {},
+        "changes": {}
+      },
+      "reviews": [
+        {
+          "round": 1,
+          "label": "1차 검토",
+          "decision": "조정수용",
+          "note": "대응표 작성과 중복 점검에 필요한 정원 3명을 반영합니다.",
+          "unit": "본부",
+          "createdAt": "2026-11-17T00:00:00.000Z",
+          "staff": 3,
+          "org": 0,
+          "breakdown": {
+            "orgName": "",
+            "staff": {
+              "일반직": 3
+            },
+            "grades": {
+              "일반직 · 6급": 1,
+              "일반직 · 7급": 1,
+              "일반직 · 8급": 1
+            },
+            "org": {},
+            "changes": {}
+          }
+        },
+        {
+          "round": 2,
+          "label": "재검토(2차)",
+          "decision": "조정수용",
+          "note": "과거 사업의 코드 대조 물량을 재산정해 7급 1명을 추가 반영합니다.",
+          "unit": "본부",
+          "createdAt": "2026-11-18T00:00:00.000Z",
+          "staff": 4,
+          "org": 0,
+          "breakdown": {
+            "orgName": "",
+            "staff": {
+              "일반직": 4
+            },
+            "grades": {
+              "일반직 · 6급": 1,
+              "일반직 · 7급": 2,
+              "일반직 · 8급": 1
+            },
+            "org": {},
+            "changes": {}
+          }
+        }
+      ],
+      "workflow": {
+        "stage": "final",
+        "history": [
+          {
+            "from": "draft",
+            "to": "review",
+            "at": "2026-11-16T00:00:00.000Z",
+            "role": "ministry",
+            "actor": "윤하준",
+            "note": "소관 검토를 위해 요구를 제출합니다."
+          },
+          {
+            "from": "review",
+            "to": "collect",
+            "at": "2026-11-19T00:00:00.000Z",
+            "role": "reviewer",
+            "actor": "김다은",
+            "note": "검토 결과를 부서 취합으로 보냅니다."
+          },
+          {
+            "from": "collect",
+            "to": "final",
+            "at": "2026-11-20T00:00:00.000Z",
+            "role": "collector",
+            "actor": "장서준",
+            "note": "소관 부서의 검토 결과를 확인하고 총괄 취합으로 보냅니다."
+          }
+        ]
+      },
+      "createdAt": "2026-11-15T00:00:00.000Z",
+      "updatedAt": "2026-11-20T00:00:00.000Z",
+      "sourceName": "2027년도 가상 시연 자료",
+      "sourceRow": 15
+    },
+    {
+      "id": "demo-workflow-v2-fin-05",
+      "demo": true,
+      "version": 1,
+      "year": 2027,
+      "ministry": "재경부",
+      "title": "지역 회계 순회교육 운영 인력 보강",
+      "office": "지역회계교육센터",
+      "unit": "소속",
+      "type": "인력 보강",
+      "theme": "회계 교육",
+      "note": "가상 시연 자료. 순회교육의 강의 일정, 교육 물품 배송, 수강 신청을 나누어 맡을 인력을 요청합니다.",
+      "requestedStaff": 4,
+      "requestedOrg": 0,
+      "breakdown": {
+        "orgName": "",
+        "staff": {
+          "일반직": 4
+        },
+        "grades": {
+          "일반직 · 7급": 2,
+          "일반직 · 8급": 1,
+          "일반직 · 9급": 1
+        },
+        "org": {},
+        "changes": {}
+      },
+      "reviews": [
+        {
+          "round": 1,
+          "label": "1차 검토",
+          "decision": "수용",
+          "note": "현장 운영 일정에 따라 강의 지원 2명과 물품·접수 담당 각 1명을 반영합니다.",
+          "unit": "소속",
+          "createdAt": "2026-11-18T00:00:00.000Z",
+          "staff": 4,
+          "org": 0,
+          "breakdown": {
+            "orgName": "",
+            "staff": {
+              "일반직": 4
+            },
+            "grades": {
+              "일반직 · 7급": 2,
+              "일반직 · 8급": 1,
+              "일반직 · 9급": 1
+            },
+            "org": {},
+            "changes": {}
+          }
+        }
+      ],
+      "workflow": {
+        "stage": "done",
+        "history": [
+          {
+            "from": "draft",
+            "to": "review",
+            "at": "2026-11-17T00:00:00.000Z",
+            "role": "ministry",
+            "actor": "윤하준",
+            "note": "소관 검토를 위해 요구를 제출합니다."
+          },
+          {
+            "from": "review",
+            "to": "collect",
+            "at": "2026-11-20T00:00:00.000Z",
+            "role": "reviewer",
+            "actor": "김다은",
+            "note": "검토 결과를 부서 취합으로 보냅니다."
+          },
+          {
+            "from": "collect",
+            "to": "final",
+            "at": "2026-11-21T00:00:00.000Z",
+            "role": "collector",
+            "actor": "장서준",
+            "note": "소관 부서의 검토 결과를 확인하고 총괄 취합으로 보냅니다."
+          },
+          {
+            "from": "final",
+            "to": "done",
+            "at": "2026-11-22T00:00:00.000Z",
+            "role": "lead",
+            "actor": "신지현",
+            "note": "이번 요구 건의 총괄 취합을 확정합니다."
+          }
+        ]
+      },
+      "createdAt": "2026-11-16T00:00:00.000Z",
+      "updatedAt": "2026-11-22T00:00:00.000Z",
+      "sourceName": "2027년도 가상 시연 자료",
+      "sourceRow": 16
+    }
+  ],
+  "batches": [
+    {
+      "id": "demo-2027-v2",
+      "name": "2027년도 가상 시연 자료",
+      "sheets": [
+        {
+          "name": "원본자료",
+          "columns": 11,
+          "id": "demo-2027-v2/0",
+          "importId": "demo-2027-v2",
+          "sourceName": "2027년도 가상 시연 자료",
+          "rowCount": 16
+        },
+        {
+          "name": "부처별 총괄",
+          "columns": 4,
+          "id": "demo-2027-v2/1",
+          "importId": "demo-2027-v2",
+          "sourceName": "2027년도 가상 시연 자료",
+          "rowCount": 4
+        }
+      ]
+    }
+  ],
+  "sheets": [
+    {
+      "name": "원본자료",
+      "columns": 11,
+      "rows": [
+        {
+          "n": 1,
+          "cells": {
+            "A": "연번",
+            "B": "부처",
+            "C": "소관 부서",
+            "D": "본부/소속",
+            "E": "요구 내용",
+            "F": "기구 명칭",
+            "G": "요구 기구(개)",
+            "H": "요구 정원(명)",
+            "I": "업무 단계",
+            "J": "최근 검토 기구(개)",
+            "K": "최근 검토 정원(명)"
+          }
+        },
+        {
+          "n": 2,
+          "cells": {
+            "A": 1,
+            "B": "교육부",
+            "C": "학습자료지원센터",
+            "D": "소속",
+            "E": "학교 학습자료 접근성 점검 인력 보강",
+            "F": "",
+            "G": 0,
+            "H": 10,
+            "I": "요구 작성",
+            "J": "",
+            "K": ""
+          }
+        },
+        {
+          "n": 3,
+          "cells": {
+            "A": 2,
+            "B": "교육부",
+            "C": "교원연수지원과",
+            "D": "본부",
+            "E": "교원 연수 신청 상담 인력 보강",
+            "F": "",
+            "G": 0,
+            "H": 4,
+            "I": "소관 검토",
+            "J": "",
+            "K": ""
+          }
+        },
+        {
+          "n": 4,
+          "cells": {
+            "A": 3,
+            "B": "교육부",
+            "C": "학교환경기획과",
+            "D": "본부",
+            "E": "학교시설 점검자료 표준화팀 신설",
+            "F": "시설자료표준화팀",
+            "G": 1,
+            "H": 5,
+            "I": "부서 취합",
+            "J": 1,
+            "K": 4
+          }
+        },
+        {
+          "n": 5,
+          "cells": {
+            "A": 4,
+            "B": "교육부",
+            "C": "교구공유지원센터",
+            "D": "소속",
+            "E": "권역 학습교구 공동 대여 인력 보강",
+            "F": "",
+            "G": 0,
+            "H": 6,
+            "I": "총괄 취합",
+            "J": 0,
+            "K": 4
+          }
+        },
+        {
+          "n": 6,
+          "cells": {
+            "A": 5,
+            "B": "교육부",
+            "C": "교육통계운영과",
+            "D": "본부",
+            "E": "교육통계 오류 정정 접수팀 신설",
+            "F": "통계정정지원팀",
+            "G": 1,
+            "H": 5,
+            "I": "취합 완료",
+            "J": 0,
+            "K": 0
+          }
+        },
+        {
+          "n": 7,
+          "cells": {
+            "A": 6,
+            "B": "외교부",
+            "C": "공관조달지원과",
+            "D": "본부",
+            "E": "공관 공동구매 정산 인력 보강",
+            "F": "",
+            "G": 0,
+            "H": 3,
+            "I": "요구 작성",
+            "J": "",
+            "K": ""
+          }
+        },
+        {
+          "n": 8,
+          "cells": {
+            "A": 7,
+            "B": "외교부",
+            "C": "언어서비스기획과",
+            "D": "본부",
+            "E": "공관 통번역 용어 관리팀 신설",
+            "F": "공관용어지원팀",
+            "G": 1,
+            "H": 4,
+            "I": "소관 검토",
+            "J": 0,
+            "K": 0
+          }
+        },
+        {
+          "n": 9,
+          "cells": {
+            "A": 8,
+            "B": "외교부",
+            "C": "순회민원지원실",
+            "D": "소속",
+            "E": "순회 영사민원 예약 안내 인력 보강",
+            "F": "",
+            "G": 0,
+            "H": 4,
+            "I": "부서 취합",
+            "J": 0,
+            "K": 4
+          }
+        },
+        {
+          "n": 10,
+          "cells": {
+            "A": 9,
+            "B": "외교부",
+            "C": "공관기록지원실",
+            "D": "소속",
+            "E": "공관 기록물 이관 목록 정비 인력 보강",
+            "F": "",
+            "G": 0,
+            "H": 4,
+            "I": "총괄 취합",
+            "J": 0,
+            "K": 3
+          }
+        },
+        {
+          "n": 11,
+          "cells": {
+            "A": 10,
+            "B": "외교부",
+            "C": "영사연락지원과",
+            "D": "본부",
+            "E": "공관 야간 문의 연계팀 신설",
+            "F": "야간문의연계팀",
+            "G": 1,
+            "H": 4,
+            "I": "취합 완료",
+            "J": 1,
+            "K": 4
+          }
+        },
+        {
+          "n": 12,
+          "cells": {
+            "A": 11,
+            "B": "재경부",
+            "C": "지역재정자료과",
+            "D": "본부",
+            "E": "지역 재정 비교자료 검증 인력 보강",
+            "F": "",
+            "G": 0,
+            "H": 5,
+            "I": "요구 작성",
+            "J": "",
+            "K": ""
+          }
+        },
+        {
+          "n": 13,
+          "cells": {
+            "A": 12,
+            "B": "재경부",
+            "C": "회계서식지원센터",
+            "D": "소속",
+            "E": "회계 서식 질의 분류 인력 보강",
+            "F": "",
+            "G": 0,
+            "H": 4,
+            "I": "소관 검토",
+            "J": "",
+            "K": ""
+          }
+        },
+        {
+          "n": 14,
+          "cells": {
+            "A": 13,
+            "B": "재경부",
+            "C": "재정통계기획과",
+            "D": "본부",
+            "E": "재정통계 공표 일정 조정팀 신설",
+            "F": "공표일정조정팀",
+            "G": 1,
+            "H": 3,
+            "I": "부서 취합",
+            "J": 0,
+            "K": 2
+          }
+        },
+        {
+          "n": 15,
+          "cells": {
+            "A": 14,
+            "B": "재경부",
+            "C": "예산분류지원과",
+            "D": "본부",
+            "E": "예산 분류코드 정비 인력 보강",
+            "F": "",
+            "G": 0,
+            "H": 5,
+            "I": "총괄 취합",
+            "J": 0,
+            "K": 4
+          }
+        },
+        {
+          "n": 16,
+          "cells": {
+            "A": 15,
+            "B": "재경부",
+            "C": "지역회계교육센터",
+            "D": "소속",
+            "E": "지역 회계 순회교육 운영 인력 보강",
+            "F": "",
+            "G": 0,
+            "H": 4,
+            "I": "취합 완료",
+            "J": 0,
+            "K": 4
+          }
+        }
+      ],
+      "id": "demo-2027-v2/0",
+      "importId": "demo-2027-v2",
+      "sourceName": "2027년도 가상 시연 자료",
+      "rowCount": 16
+    },
+    {
+      "name": "부처별 총괄",
+      "columns": 4,
+      "rows": [
+        {
+          "n": 1,
+          "cells": {
+            "A": "부처",
+            "B": "요구 건수",
+            "C": "요구 기구(개)",
+            "D": "요구 정원(명)"
+          }
+        },
+        {
+          "n": 2,
+          "cells": {
+            "A": "교육부",
+            "B": 5,
+            "C": 2,
+            "D": 30
+          },
+          "formulas": {
+            "B": "=COUNTIF('원본자료'!$B$2:$B$16,A2)",
+            "C": "=SUMIF('원본자료'!$B$2:$B$16,A2,'원본자료'!$G$2:$G$16)",
+            "D": "=SUMIF('원본자료'!$B$2:$B$16,A2,'원본자료'!$H$2:$H$16)"
+          }
+        },
+        {
+          "n": 3,
+          "cells": {
+            "A": "외교부",
+            "B": 5,
+            "C": 2,
+            "D": 19
+          },
+          "formulas": {
+            "B": "=COUNTIF('원본자료'!$B$2:$B$16,A3)",
+            "C": "=SUMIF('원본자료'!$B$2:$B$16,A3,'원본자료'!$G$2:$G$16)",
+            "D": "=SUMIF('원본자료'!$B$2:$B$16,A3,'원본자료'!$H$2:$H$16)"
+          }
+        },
+        {
+          "n": 4,
+          "cells": {
+            "A": "재경부",
+            "B": 5,
+            "C": 1,
+            "D": 21
+          },
+          "formulas": {
+            "B": "=COUNTIF('원본자료'!$B$2:$B$16,A4)",
+            "C": "=SUMIF('원본자료'!$B$2:$B$16,A4,'원본자료'!$G$2:$G$16)",
+            "D": "=SUMIF('원본자료'!$B$2:$B$16,A4,'원본자료'!$H$2:$H$16)"
+          }
+        }
+      ],
+      "id": "demo-2027-v2/1",
+      "importId": "demo-2027-v2",
+      "sourceName": "2027년도 가상 시연 자료",
+      "rowCount": 4
+    }
+  ],
+  "directory": {
+    "accounts": [
+      {
+        "id": "demo-ministry-0",
+        "name": "김서윤",
+        "role": "ministry",
+        "ministry": "교육부",
+        "department": "",
+        "enabled": true
+      },
+      {
+        "id": "demo-reviewer-0",
+        "name": "박도현",
+        "role": "reviewer",
+        "ministry": "교육부",
+        "department": "",
+        "enabled": true
+      },
+      {
+        "id": "demo-collector-0",
+        "name": "이수민",
+        "role": "collector",
+        "ministry": "",
+        "department": "사회조직과",
+        "enabled": true
+      },
+      {
+        "id": "demo-ministry-1",
+        "name": "한지우",
+        "role": "ministry",
+        "ministry": "외교부",
+        "department": "",
+        "enabled": true
+      },
+      {
+        "id": "demo-reviewer-1",
+        "name": "최지안",
+        "role": "reviewer",
+        "ministry": "외교부",
+        "department": "",
+        "enabled": true
+      },
+      {
+        "id": "demo-collector-1",
+        "name": "정유진",
+        "role": "collector",
+        "ministry": "",
+        "department": "행정조직과",
+        "enabled": true
+      },
+      {
+        "id": "demo-ministry-2",
+        "name": "윤하준",
+        "role": "ministry",
+        "ministry": "재경부",
+        "department": "",
+        "enabled": true
+      },
+      {
+        "id": "demo-reviewer-2",
+        "name": "김다은",
+        "role": "reviewer",
+        "ministry": "재경부",
+        "department": "",
+        "enabled": true
+      },
+      {
+        "id": "demo-collector-2",
+        "name": "장서준",
+        "role": "collector",
+        "ministry": "",
+        "department": "경제조직과",
+        "enabled": true
+      },
+      {
+        "id": "demo-lead",
+        "name": "신지현",
+        "role": "lead",
+        "ministry": "",
+        "department": "",
+        "enabled": true
+      },
+      {
+        "id": "demo-admin",
+        "name": "이정우",
+        "role": "admin",
+        "ministry": "",
+        "department": "",
+        "enabled": true
+      }
+    ],
+    "routes": [
+      {
+        "ministry": "교육부",
+        "department": "사회조직과",
+        "enabled": true
+      },
+      {
+        "ministry": "외교부",
+        "department": "행정조직과",
+        "enabled": true
+      },
+      {
+        "ministry": "재경부",
+        "department": "경제조직과",
+        "enabled": true
+      }
+    ]
+  },
+  "attachments": []
+}
