@@ -51,7 +51,7 @@ h1, h2, h3, p { margin: 0; }
 .brand-emblem i:nth-child(2) { height: 23px; }
 .brand-emblem i:last-child { height: 18px; }
 .brand-titles { display: grid; gap: 2px; }
-.brand-titles strong { font-size: 1.33rem; font-weight: 750; letter-spacing: -.055em; line-height: 1.25; }
+.brand-titles strong { font-size: 1.33rem; font-weight: 750; letter-spacing: -.055em; line-height: 1.25; word-break: keep-all; }
 .brand-titles small { font-size: .81rem; color: #bed0e5; letter-spacing: -.02em; }
 .navigation { display: grid; gap: 5px; padding: 20px 15px; margin: 0 3px; border-top: 1px solid #96b2d324; }
 .nav-item { position: relative; display: flex; align-items: center; gap: 13px; width: 100%; min-height: 47px; border: 0; border-radius: 7px; background: transparent; color: #c5d4e6; font-size: .96rem; font-weight: 540; text-align: left; padding: 11px 15px; }

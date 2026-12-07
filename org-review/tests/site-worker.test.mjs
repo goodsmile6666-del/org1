@@ -4,7 +4,7 @@ import { gzipSync } from 'node:zlib';
 import { createSiteWorker } from '../worker/index.mjs';
 
 const site='https://test.example.invalid';
-const assetText='<html lang="ko">직제검토</html>';
+const assetText='<html lang="ko">정부조직 직제관리 시스템</html>';
 const worker=createSiteWorker({'/index.html':['text/html; charset=utf-8','"abc"',gzipSync(assetText).toString('base64')]});
 const summaryPath=site+'/api/bizrouter-summary';
 const headers={'Content-Type':'application/json',origin:site,'oai-authenticated-user-id':'owner-fixture'};

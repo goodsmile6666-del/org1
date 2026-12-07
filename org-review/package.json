@@ -1,5 +1,6 @@
 {
-  "name": "org-review-workspace",
+  "name": "government-organization-management-system",
+  "description": "정부조직 직제관리 시스템",
   "private": true,
   "type": "module",
   "scripts": { "start": "node server.mjs" }

@@ -201,7 +201,7 @@ function downloadCsv(rows, total, firstLabel, secondLabel, groupLabel, metricLab
   const url = URL.createObjectURL(new Blob([csv], { type: 'text/csv;charset=utf-8' }));
   const anchor = document.createElement('a');
   anchor.href = url;
-  anchor.download = ('직제검토_' + groupLabel + '별_' + metricLabel + '.csv').replace(/[\\/:*?"<>|]/g, '_');
+  anchor.download = ('정부조직 직제관리 시스템_' + groupLabel + '별_' + metricLabel + '.csv').replace(/[\\/:*?"<>|]/g, '_');
   anchor.click();
   setTimeout(() => URL.revokeObjectURL(url), 1000);
 }
