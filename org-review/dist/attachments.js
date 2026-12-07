@@ -1,5 +1,6 @@
 import { parseWorkbook, zipEntries } from './importer.js';
 import { getAttachment } from './json-store.js';
+import {browserDemo} from './workspace-mode.js';
 
 import {normalizeGrades} from './request-grades.js';
 export const evidenceTypes = '.txt,.md,.csv,.docx,.hwpx,.pdf,.xlsx';
@@ -125,10 +126,11 @@ export function mountAttachments(container,record,{editable=false,onSave,onSumma
   const list=el('div',undefined,'stack');
   const actions=el('div',undefined,'actions');
   const section=el('section',undefined,'review-card stack');
-  section.append(el('h3','첨부 자료와 AI 요약'),list,status);
+  section.append(el('h3',browserDemo?'첨부 자료':'첨부 자료와 AI 요약'),list,status);
   if (editable) {
-    section.append(el('p','TXT·CSV·DOCX·HWPX·PDF·정기직제 XLSX, 최대 8MB. 파일을 선택하면 원본을 저장하고 추출한 본문을 BizRouter로 보내 요약합니다.','muted'));
-    actions.append(action('파일 첨부·AI 요약',()=>filePicker.click()),filePicker);
+    const hint=browserDemo?'첨부 원본을 이 브라우저에 저장합니다.':'파일을 선택하면 원본을 저장하고 추출한 본문을 BizRouter로 보내 요약합니다.';
+    section.append(el('p','TXT·CSV·DOCX·HWPX·PDF·정기직제 XLSX, 최대 8MB. '+hint,'muted'));
+    actions.append(action(browserDemo?'파일 첨부':'파일 첨부·AI 요약',()=>filePicker.click()),filePicker);
     section.append(actions);
   }
   container.replaceChildren(section);
@@ -170,7 +172,8 @@ export function mountAttachments(container,record,{editable=false,onSave,onSumma
     const id=crypto.randomUUID();
     const meta={id,name:file.name,size:file.size,storageKey:current.id+'/'+id,uploadedAt:new Date().toISOString()};
     await persist([...(current.attachments || []),meta],{storageKey:meta.storageKey,file});
-    await analyze(meta,file,extracted);
+    if(browserDemo)status.textContent='첨부 원본을 이 브라우저에 저장했습니다.';
+    else await analyze(meta,file,extracted);
   }
   function render() {
     list.replaceChildren();
@@ -180,14 +183,14 @@ export function mountAttachments(container,record,{editable=false,onSave,onSumma
       if (meta.summary) {
         card.append(el('p','BizRouter · '+meta.model+(meta.sourceRow ? ' · 원본자료 '+meta.sourceRow+'행' : ''),'muted'));
         const content=el('p',meta.summary); content.style.whiteSpace='pre-wrap';card.append(content);
-      } else card.append(el('p','AI 요약 대기','muted'));
+      } else if(!browserDemo)card.append(el('p','AI 요약 대기','muted'));
       const controls=el('div',undefined,'actions');
       controls.append(action('원본 내려받기',()=>run(async()=>{
         const url=URL.createObjectURL(await fetchFile(meta));
         const link=el('a');link.href=url;link.download=meta.name;document.body.append(link);link.click();link.remove();setTimeout(()=>URL.revokeObjectURL(url),30000);
         status.textContent='원본 다운로드를 시작했습니다.';
       })));
-      if (editable) controls.append(action('BizRouter로 다시 요약',()=>run(()=>analyze(meta))));
+      if (editable && !browserDemo) controls.append(action('BizRouter로 다시 요약',()=>run(()=>analyze(meta))));
       card.append(controls);list.append(card);
     }
     if (!list.childElementCount) list.append(el('p','등록한 첨부 파일이 없습니다.','muted'));

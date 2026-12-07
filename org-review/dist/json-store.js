@@ -2,6 +2,8 @@ import {createDemoWorkspace} from './demo-workspace.js';
 import {initialDirectory, updateAccount, updateRoute} from './workflow.js';
 import {readLegacyWorkspace} from './local-store.js';
 import {validateWorkspace} from './workspace-format.js';
+import {browserDemo} from './workspace-mode.js';
+import {readBrowserWorkspace,writeBrowserWorkspace} from './browser-workspace.js';
 export {hasLegacyWorkspace} from './local-store.js';
 export {validateWorkspace} from './workspace-format.js';
 
@@ -22,8 +24,7 @@ async function failure(response) {
   return new Error(typeof body.error === 'string' ? body.error : '업무 JSON 파일을 처리할 수 없습니다 (HTTP ' + response.status + ').');
 }
 
-function remember(data, response) {
-  const etag = response.headers.get('etag');
+function remember(data, etag) {
   if (!etag) throw new Error('저장된 업무 JSON의 버전을 확인할 수 없습니다. 다시 불러오세요.');
   current = data;
   revision = etag;
@@ -31,21 +32,33 @@ function remember(data, response) {
 }
 
 async function readFile() {
+  if (browserDemo) {
+    const stored=await readBrowserWorkspace();
+    if (!stored) return null;
+    if (current && stored.revision===revision) return current;
+    return remember(validateWorkspace(JSON.parse(stored.text)),stored.revision);
+  }
   const response = await fetch(endpoint, {cache:'no-store', headers:revision ? {'If-None-Match':revision} : {}});
   if (response.status === 304 && current) return current;
   if (response.status === 204) return null;
   if (!response.ok) throw await failure(response);
-  return remember(validateWorkspace(await response.json()), response);
+  return remember(validateWorkspace(await response.json()), response.headers.get('etag'));
 }
 
 async function writeFile(data, expected) {
+  if (browserDemo) {
+    const next=await writeBrowserWorkspace(data,expected);
+    if (!next) return false;
+    remember(data,next);
+    return true;
+  }
   const headers = {'Content-Type':'application/json'};
   if (expected == null) headers['If-None-Match'] = '*';
   else headers['If-Match'] = expected;
   const response = await fetch(endpoint, {method:'PUT', headers, body:JSON.stringify(data)});
   if (response.status === 412) return false;
   if (!response.ok) throw await failure(response);
-  remember(data, response);
+  remember(data, response.headers.get('etag'));
   return true;
 }
 

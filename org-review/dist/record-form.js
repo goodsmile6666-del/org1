@@ -1,4 +1,5 @@
 import {esc, number, button, option, stages, roundLabel, modal} from './ui.js';
+import {browserDemo} from './workspace-mode.js';
 import {splitRequestGrades,gradeFields,bindGradeInputs,finishGradeBreakdown,gradeSummary,normalizeGrades,reviewHeadcount} from './request-grades.js';
 
 function field(name, label, value='', {type='text', required=false, full=false, readonly=false}={}) {
@@ -52,7 +53,7 @@ export function editRequest(record,{year,ministry,lockedMinistry=false,initialTi
   const r = record || {title:initialTitle};
   const parts=splitRequestGrades(r);
   const el = modal(record ? '요구 내용 수정' : '요구 등록', '<form><div class="dialog-body form-grid">' +
-    (fileName ? '<div class="full form-context"><strong>'+esc(fileName)+'</strong><p>초안을 저장하면 이 파일을 첨부하고 내용을 BizRouter로 보내 요약합니다.</p></div>' : '') +
+    (fileName ? '<div class="full form-context"><strong>'+esc(fileName)+'</strong><p>'+(browserDemo?'초안을 저장하면 이 파일을 요구 건에 첨부합니다.':'초안을 저장하면 이 파일을 첨부하고 내용을 BizRouter로 보내 요약합니다.')+'</p></div>' : '') +
     field('year','직제 연도',r.year || year,{type:'number',required:true,readonly:Boolean(record?.sourceRow)}) +
     field('ministry','요구 부처',r.ministry || ministry,{required:true,readonly:lockedMinistry || Boolean(record?.sourceRow)}) +
     area('title','요구 내용',r.title,true) +
@@ -67,7 +68,7 @@ export function editRequest(record,{year,ministry,lockedMinistry=false,initialTi
     field('legalBasis','기능수행 근거법령',r.legalBasis,{full:true}) +
     area('note','요구 비고',r.note) + breakdownFields({...r.breakdown,staff:parts.otherStaff,grades:parts.otherGrades}) +
     field('office','소관 부서',r.office,{full:true}) +
-    '</div>' + formFooter(fileName ? '초안 저장 및 AI 요약' : '초안 저장') + '</form>');
+    '</div>' + formFooter(fileName && !browserDemo ? '초안 저장 및 AI 요약' : '초안 저장') + '</form>');
   bindGradeInputs(el.querySelector('form'));
   bindForm(el,f => {
     const recordYear = Number(f.get('year'));

@@ -1,4 +1,5 @@
 import {esc,icon,option} from './ui.js';
+import {browserDemo} from './workspace-mode.js';
 import {ROLE_LABELS,directoryActor,usableAccount} from './workflow.js';
 
 const roleInfo={
@@ -23,7 +24,7 @@ export function renderEntry(host,{directory,onEnter}) {
   host.innerHTML='<div class="role-gate"><header class="gate-top"><div class="gate-brand"><span class="brand-emblem" aria-hidden="true"><i></i><i></i><i></i></span><strong>정부조직 직제관리 시스템</strong></div></header>'+
     '<div class="gate-content"><section class="gate-intro"><div class="gate-intro-text"><p class="gate-kicker">조직·정원 관리</p><h1>정기직제 <br>업무 공간</h1><p class="gate-description">부처의 요구 한 건이 전체 취합에 이르기까지,<br>담당자별 업무를 이어서 처리합니다.</p></div>'+
     '<ol class="gate-flow" aria-label="처리 순서">'+steps.map(([title,role])=>'<li><span class="step-dot"></span><div><strong>'+title+'</strong><small>'+role+'</small></div></li>').join('')+'</ol></section>'+
-    '<form class="gate-form"><header><span class="gate-mode">JSON 파일 · 프로토타입</span><h2>담당 역할 선택</h2><p>역할과 소속을 선택해 업무를 시작하세요.</p></header>'+
+    '<form class="gate-form"><header><span class="gate-mode">'+(browserDemo?'개별 시연 · 이 브라우저에 저장':'JSON 파일 · 프로토타입')+'</span><h2>담당 역할 선택</h2><p>역할과 소속을 선택해 업무를 시작하세요.</p></header>'+
     '<fieldset class="role-options"><legend class="gate-sr">담당 역할</legend>'+Object.entries(roleInfo).map(([key,info])=>{
       return '<label class="role-choice"><input type="radio" name="role" value="'+key+'"'+(key===selectedRole?' checked':'')+'><span class="role-tile"><span class="tile-icon">'+icon(info.glyph)+'</span><span><strong>'+ROLE_LABELS[key]+'</strong><small>'+info.detail+'</small></span><span class="tile-check" aria-hidden="true">'+icon('check')+'</span></span></label>';
     }).join('')+'</fieldset>'+

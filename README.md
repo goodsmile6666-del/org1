@@ -4,6 +4,8 @@
 
 [심사 설명 자료 — 업무 빈도, 시연 절차, 검증 근거, 도입 조건](docs/project-review.md)
 
+**[설치 없이 심사용 시연 열기](https://org-review-iota.vercel.app/)** — 각 브라우저는 가상 요구 15건으로 시작합니다. 같은 브라우저·주소에서 역할을 바꾸면 방금 저장한 요구를 이어서 검토할 수 있습니다. 다른 기기로 옮기려면 **권한 관리자 → 업무 자료 백업**에서 JSON을 내보내고 복원합니다. Vercel 시연은 첨부 원본을 브라우저에 보관하며, BizRouter 요약은 서버 키를 설정한 로컬·비공개 앱에서 제공합니다.
+
 ## 누가 언제 쓰는가
 
 | 담당자 | 업무가 반복되는 시점 | 앱에서 확인하는 내용 |
@@ -37,3 +39,7 @@ node org-review/server.mjs
 - **적용 범위** — 부처 조직·인사 부서와 행안부 직제 검토 부서가 같은 양식으로 시범 운영할 수 있습니다. 현재 역할 선택은 시연용입니다. 실사용 전에는 기관 계정과 담당 범위를 연결하고 서버에서 자료 접근을 통제해야 합니다. [부서별 적용 조건](docs/project-review.md#확산-가능성10점)
 
 로컬 변경 사항은 [업무 데이터 JSON](data/org-review.json)에 저장합니다. **권한 관리자 → 권한 관리 → 업무 자료 백업**에서 첨부 원본을 포함해 내려받고 복원할 수 있습니다. 첨부 문서 AI 요약을 사용할 때만 서버에 BizRouter 키와 모델을 설정합니다. [BizRouter 설정](org-review/BIZROUTER.md)
+
+### Vercel 배포 설정
+
+GitHub 저장소의 `main`을 연결합니다. Root Directory가 저장소 루트 또는 `org-review`일 때 해당 위치의 `vercel.json`이 정적 빌드 명령과 출력 폴더 `vercel-public`을 지정합니다. Framework Preset은 **Other**입니다. `node org-review/server.mjs`는 PC에서 실행하는 명령입니다.

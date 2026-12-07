@@ -1,4 +1,5 @@
 import {parseWorkbook} from './importer.js';
+import {browserDemo} from './workspace-mode.js';
 import {initWorkspace,loadData,loadSheet,saveRecord,importBatch,getDirectory,saveAccount,saveRoute} from './json-store.js';
 import {renderBackup} from './workspace-backup.js';
 import {renderAnalysis} from './analysis.js';
@@ -143,8 +144,9 @@ function detail(r,file=null){
     const saved=await persist(attachmentRecord,changed,epoch,attachment);attachmentRecord=saved;return saved;
   }});
   const summary=el.querySelector('#row-summary');
-  if(r.aiSummary || (editable && r.sourceRow)){
-    summary.innerHTML='<section class="review-card"><h3>요구 행 AI 요약</h3>'+(r.aiSummary?'<p class="review-note">'+esc(r.aiSummary.summary)+'</p><small>'+esc(r.aiSummary.model)+'</small>':'<p class="muted">이 요구 행의 내용과 수량만 BizRouter에 보내 요약합니다.</p>')+(editable?button('summarize-row',r.aiSummary?'다시 요약':'BizRouter로 행 요약','secondary'):'')+'<p role="status"></p></section>';
+  const canSummarize=editable && !browserDemo;
+  if(r.aiSummary || (canSummarize && r.sourceRow)){
+    summary.innerHTML='<section class="review-card"><h3>요구 행 AI 요약</h3>'+(r.aiSummary?'<p class="review-note">'+esc(r.aiSummary.summary)+'</p><small>'+esc(r.aiSummary.model)+'</small>':'<p class="muted">이 요구 행의 내용과 수량만 BizRouter에 보내 요약합니다.</p>')+(canSummarize?button('summarize-row',r.aiSummary?'다시 요약':'BizRouter로 행 요약','secondary'):'')+'<p role="status"></p></section>';
     const b=summary.querySelector('button');
     if(b)b.onclick=async()=>{
       b.disabled=true;const feedback=summary.querySelector('[role=status]');feedback.textContent='BizRouter에서 요약 중입니다.';
@@ -192,7 +194,9 @@ async function previewImport(file){
       batch.fingerprint+=':'+actor.ministry;
     }else batch.records=batch.records.map(r=>({...r,workflow:{stage:'review',history:[]}}));
     const total=batch.records.reduce((n,r)=>n+r.requestedStaff,0);
-    const el=modal('가져오기 확인','<div class="dialog-body stack"><h3>'+esc(batch.name)+'</h3><div class="form-context"><strong>'+esc(batch.year)+'년도 · '+esc(ministry?actor.ministry:'전체 부처')+'</strong><p>요구 '+number(batch.records.length)+'건 · 정원 '+number(total)+'명</p></div><p>'+ (ministry?'소속 부처 행을 각각 독립된 초안으로 등록합니다. 각 건에서 AI 요약을 확인하고 제출할 수 있습니다.':'요구·검토 차수와 원본 시트를 보관합니다. 각 요구 건은 검토 단계에서 이어집니다.')+'</p><p class="muted">저장 위치 · 업무 자료 JSON 파일</p></div><footer class="dialog-actions"><span role="alert" class="form-error"></span>'+button('close','취소')+button('confirm-import','가져오기','primary')+'</footer>');
+    const importNote=ministry?'소속 부처 행을 각각 독립된 초안으로 등록합니다.':'요구·검토 차수와 원본 시트를 보관합니다. 각 요구 건은 검토 단계에서 이어집니다.';
+    const storageLabel=browserDemo?'이 브라우저':'업무 자료 JSON 파일';
+    const el=modal('가져오기 확인','<div class="dialog-body stack"><h3>'+esc(batch.name)+'</h3><div class="form-context"><strong>'+esc(batch.year)+'년도 · '+esc(ministry?actor.ministry:'전체 부처')+'</strong><p>요구 '+number(batch.records.length)+'건 · 정원 '+number(total)+'명</p></div><p>'+importNote+'</p><p class="muted">저장 위치 · '+storageLabel+'</p></div><footer class="dialog-actions"><span role="alert" class="form-error"></span>'+button('close','취소')+button('confirm-import','가져오기','primary')+'</footer>');
     const confirm=el.querySelector('[data-action="confirm-import"]');
     confirm.onclick=async()=>{
       confirm.disabled=true;
@@ -233,8 +237,12 @@ document.addEventListener('click',e=>{
 });
 main.addEventListener('click',e=>{if(e.target.closest('[data-action=retry]'))reload().catch(fail);});
 async function start(){
+  if(browserDemo){
+    $('.connection-copy strong').textContent='이 브라우저에 저장';
+    $('.connection-copy small').textContent='개별 시연';
+  }
   choose();
-  if(['localhost','127.0.0.1'].includes(location.hostname)){
+  if(!browserDemo && ['localhost','127.0.0.1'].includes(location.hostname)){
     try{const res=await fetch('/local-workbooks');if(res.ok && res.headers.get('Content-Type')?.includes('application/json'))localFiles=await res.json();}catch{/* File picker remains available. */}
   }
 }
